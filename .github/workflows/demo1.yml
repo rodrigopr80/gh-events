@@ -4,6 +4,12 @@ on:
     types: 
       - opened
   workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths-ignore:
+      - 'README.md'
+      - '.github/workflows/**'
 jobs:
   deploy:
     runs-on: ubuntu-latest
