@@ -1,6 +1,6 @@
 name: Events Demo 1
 on:
-  pull_request:
+  pull_request:          # pull requests based on a fork do not trigger workflows by default, see https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#pull-request-event-pull_request
     types: 
       - opened
   workflow_dispatch:

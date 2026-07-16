@@ -11,6 +11,8 @@ function HelpBox({ title, text }) {
   );
 }
 
+// PropTypes for type checking
+
 HelpBox.propTypes = {
   title: string,
   text: string,
